@@ -9,6 +9,6 @@ a system of this kind.
 
 Project Management:
 
-1. [First Sprint](https://github.com/FMCalisto/karat18_webpage/wiki/First-Sprint)
-2. [Second Sprint](https://github.com/FMCalisto/karat18_webpage/wiki/Second-Sprint)
-3. [Third Sprint](https://github.com/FMCalisto/karat18_webpage/wiki/Third-Sprint)
+1. [First Sprint](https://github.com/FMCalisto/karat18_webpage/wiki/1.1)-First-Sprint)
+2. [Second Sprint](https://github.com/FMCalisto/karat18_webpage/wiki/1.2)-Second-Sprint)
+3. [Third Sprint](https://github.com/FMCalisto/karat18_webpage/wiki/1.3)-Third-Sprint)
