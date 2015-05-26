@@ -6,4 +6,4 @@ Karat18 focuses exclusively on high income projects, allowing contractors to sel
 
 ##### Website
 
-http://karat18.biz/engb/
+http://karat18.biz/
